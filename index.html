@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEAN WILFRIED ETTIEN | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <nav class="navbar">
+        <div class="logo">EJW</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#piscines">Formation</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-image-container">
+            <div class="circle-mask">
+                <img src="logo.png" alt="JEAN WILFRIED ETTIEN">
+            </div>
+        </div>
+        <div class="hero-text">
+            <h1>Hi, It's <span id="typewriter-name"></span></h1>
+            <p class="description">
+                Étudiant en 1re année de Bachelor à <strong>Epitech Nancy</strong>. 
+                Actuellement en phase d'exploration intensive, j'ai acquis des bases solides à travers trois piscines intensives. 
+                <strong>Ouvert à toutes les branches de la tech</strong>, je choisirai ma spécialisation en deuxième année avec une vision globale des enjeux numériques.
+            </p>
+            <div class="social-icons">
+                <a href="https://linkedin.com/in/jean-wilfried-ettien-12b8383a2" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/jeanwilfriedettien-collab" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-hire">Me contacter</a>
+                <a href="Newcv.pdf" download="Newcv.pdf" class="btn-cv">Mon CV</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="piscines" class="content-section">
+        <h2 class="section-title">Mes <span>Piscines Epitech</span></h2>
+        <div class="piscine-container">
+            <div class="piscine-card">
+                <div class="num">01</div>
+                <h3>Piscine Python</h3>
+                <p>Immersion dans les bases de l'algorithmique, logique de programmation et manipulation de scripts fondamentaux.</p>
+            </div>
+            <div class="piscine-card">
+                <div class="num">02</div>
+                <h3>Piscine Web</h3>
+                <p>Maîtrise du Frontend (HTML/CSS/JS), du Backend et des bases de données pour concevoir des applications complètes.</p>
+            </div>
+            <div class="piscine-card">
+                <div class="num">03</div>
+                <h3>Piscine Data & AI</h3>
+                <p>Analyse de datasets, initiation au Machine Learning et aux enjeux de l'intelligence artificielle moderne.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="content-section">
+        <h2 class="section-title">Stack <span>Technique</span></h2>
+        <div class="skills-grid">
+            <div class="skill-item"><i class="fa-brands fa-docker"></i> Docker & Containers</div>
+            <div class="skill-item"><i class="fa-brands fa-laravel"></i> Laravel Framework</div>
+            <div class="skill-item"><i class="fa-brands fa-figma"></i> UX Design (Figma)</div>
+            <div class="skill-item"><i class="fa-brands fa-ubuntu"></i> Ubuntu / Linux</div>
+            <div class="skill-item"><i class="fa-solid fa-code"></i> VS Code & Git</div>
+        </div>
+    </section>
+
+    <section id="projets" class="content-section">
+        <h2 class="section-title">Mes <span>Réalisations</span></h2>
+        <div class="projects-list">
+            <div class="project-card">
+                <div class="project-header">
+                    <h3>01. Hortus (Shifters)</h3>
+                    <span class="award">Meilleur Projet Campus</span>
+                </div>
+                <p>Comparateur de données environnementales complexe visant à faciliter la transition écologique par l'analyse d'indicateurs précis.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>02. Alice NLP</h3>
+                <p>Analyseur de données textuelles utilisant le TALN pour évaluer la richesse lexicale et la diversité sémantique de grands volumes de textes.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>03. TARDIS</h3>
+                <p>Projet d'analyse de la ponctualité ferroviaire à travers le traitement de datasets massifs pour identifier les causes de retards.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>04. E-to-DO</h3>
+                <p>Application de gestion de tâches (To-Do List) optimisée pour l'efficacité, avec une interface pensée UX/UI sur Figma.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-footer">
+        <h2 class="section-title">Restons <span>en contact</span></h2>
+        <div class="footer-links">
+            <a href="mailto:jeanwilfriedettien@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+            <a href="https://linkedin.com/in/jean-wilfried-ettien-12b8383a2" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com/jeanwilfriedettien-collab" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
