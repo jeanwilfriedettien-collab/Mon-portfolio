@@ -50,6 +50,14 @@ body { background-color: var(--bg-color); color: var(--text-color); font-family:
 .project-card { background: var(--card-bg); padding: 2rem; border-radius: 15px; border-left: 4px solid var(--main-color); transition: 0.3s; }
 .project-card:hover { transform: translateX(10px); background: #0f0f0f; }
 .project-card .award { background: var(--main-color); color: white; font-size: 0.7rem; padding: 3px 10px; border-radius: 10px; font-weight: 700; }
+.category-title {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    color: #22c55e; /* Ta couleur verte actuelle */
+    border-bottom: 2px solid rgba(34, 197, 94, 0.2);
+    padding-bottom: 10px;
+}
 
 /* FOOTER CONTACT */
 .contact-footer { padding: 60px 8%; text-align: center; background: #050505; }
@@ -73,4 +81,44 @@ body { background-color: var(--bg-color); color: var(--text-color); font-family:
     .hero { flex-direction: column; text-align: center; height: auto; padding-top: 100px; padding-bottom: 40px; }
     .circle-mask { width: 260px; height: 260px; }
     .hero-buttons, .social-icons { justify-content: center; }
+}
+/* centrage des titre de mes projets en meme temps couleurs */
+h2, .category-title {
+    text-align: center;
+    width: 100%;
+    color: #e11d48; /* red foncé */
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    }
+/* Conteneur de la Stack Technique */
+.stack-container {
+    display: flex;
+    flex-wrap: wrap;       /* Permet de passer à la ligne */
+    justify-content: center; /* Centre les badges horizontalement */
+    gap: 15px;             /* Espace entre les badges */
+    max-width: 800px;      /* Limite la largeur pour forcer la juxtaposition */
+    margin: 0 auto;        /* Centre le conteneur lui-même */
+    padding: 20px;
+}
+
+/* Style de tes badges (Rouge/Noir/Blanc comme demandé) */
+.stack-badge {
+    border: 1px solid #e11d48; /* Ton rouge thématique */
+    border-radius: 50px;
+    padding: 10px 20px;
+    background-color: #000000;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Segoe UI', sans-serif;
+    transition: transform 0.3s ease;
+}
+
+.stack-badge:hover {
+    transform: scale(1.05); /* Petit effet dynamique au survol */
+    background-color: #1a1a1a;
 }
