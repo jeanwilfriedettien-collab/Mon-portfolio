@@ -4,17 +4,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const nameText = "JEAN WILFRIED";
     let index = 0;
 
-    // 1. Gestion du curseur (uniquement si souris détectée et écran large)
+    // 1.curseur uniquement sur écran large
     if (window.matchMedia("(pointer: fine)").matches) {
         document.addEventListener('mousemove', (e) => {
             cursor.style.left = e.clientX + 'px';
             cursor.style.top = e.clientY + 'px';
         });
     } else {
-        cursor.style.display = 'none'; // Cache sur mobile/tablette
+        cursor.style.display = 'none'; // souris disparait sur tel ou tablette
     }
 
-    // 2. Écriture automatique
+    // 2. Écriture autom
     function typeWriter() {
         if (nameElement && index < nameText.length) {
             nameElement.innerHTML += nameText.charAt(index);
