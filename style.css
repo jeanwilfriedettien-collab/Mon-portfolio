@@ -80,7 +80,7 @@ body { background-color: var(--bg-color); color: var(--text-color);
     background-color: #1a1a1a;
 }
 
-/* PROJETS (CONFIGURATION DE LA GRILLE VISUELLE) */
+/* PROJETS */
 .projects-container { padding: 40px 8%; }
 
 .projects-grid { 
@@ -107,7 +107,7 @@ body { background-color: var(--bg-color); color: var(--text-color);
     color: #ffffff;
 }
 
-/* maxi 4 ligne*/
+/* maxi ::4 ligne*/
 .project-card p {
     color: #aaa;
     font-size: 0.9rem;
@@ -118,7 +118,7 @@ body { background-color: var(--bg-color); color: var(--text-color);
     padding-right: 5px;      /* Permet de laisser */
 }
 
-/* Personnalisation de la barre de défilement pour qu'elle reste très discrète et moderne */
+/*Pour la barre de défilement */
 .project-card p::-webkit-scrollbar {
     width: 4px;
 }
